@@ -2,6 +2,10 @@
 
 A responsive flower shop website built with HTML, CSS, and JavaScript. This project features a clean layout, attractive product sections, and a user-friendly design for showcasing flowers.
 
+## 🌐 Live Demo
+
+[View Flower.com](https://maksudurrhmn.github.io/Flower.com/)
+
 ## ✨ Features
 
 - Responsive navigation bar
