@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Discover beautiful fresh flowers and floral arrangements at Flower.com. Find the perfect flowers for every occasion."
+    />
+    <meta name="author" content="Maksudur Rahman" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <title>Flower.com | Fresh Flowers & Beautiful Arrangements</title>
+
+    <link rel="icon" type="image/x-icon" href="Images/icons8-orchid-96.png" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ==================== Header ==================== -->
+
+    <header>
+      <input type="checkbox" id="toggler" />
+
+      <label for="toggler" class="fas fa-bars" aria-label="Toggle navigation"></label>
+
+      <a href="#home" class="logo"> Flower<span>.com</span> </a>
+
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#review">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="icons">
+        <a href="#products" class="fas fa-heart" aria-label="Wishlist" title="Wishlist"></a>
+
+        <a
+          href="#products"
+          class="fas fa-shopping-cart"
+          aria-label="Shopping cart"
+          title="Shopping cart"
+        ></a>
+
+        <a href="#contact" class="fas fa-user" aria-label="Account" title="Account"></a>
+      </div>
+    </header>
+
+    <!-- ==================== Home Section ==================== -->
+
+    <section class="home" id="home">
+      <div class="content">
+        <h3>Fresh Flowers</h3>
+
+        <span>Natural & Beautiful Flowers</span>
+
+        <p>
+          Bring beauty and freshness into your life with our carefully selected flowers. Discover
+          beautiful arrangements perfect for every special moment.
+        </p>
+
+        <a href="#products" class="btn">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- ==================== About Section ==================== -->
+
+    <section class="about" id="about">
+      <h1 class="heading"><span>About</span> Us</h1>
+
+      <div class="row">
+        <div class="video-container">
+          <video autoplay muted loop playsinline>
+            <source src="Images/about-vid.mp4" type="video/mp4" />
+            Your browser does not support the video element.
+          </video>
+
+          <h3>Best Flowers Seller</h3>
+        </div>
+
+        <div class="content">
+          <h3>Why Choose Us?</h3>
+
+          <p>
+            We believe flowers have the power to make every moment special. Our beautiful floral
+            collections are carefully selected to bring happiness, freshness, and elegance to your
+            life.
+          </p>
+
+          <p>
+            Whether you are celebrating a special occasion or simply making someone's day brighter,
+            we have something beautiful for you.
+          </p>
+
+          <a href="#products" class="btn">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Features Section ==================== -->
+
+    <section class="icons-container">
+      <div class="icons">
+        <img src="Images/icon-1.png" alt="Delivery truck" />
+
+        <div class="info">
+          <h3>Free Delivery</h3>
+          <span>On all orders</span>
+        </div>
+      </div>
+
+      <div class="icons">
+        <img src="Images/icon-2.png" alt="Return package" />
+
+        <div class="info">
+          <h3>10 Days Return</h3>
+          <span>Money-back guarantee</span>
+        </div>
+      </div>
+
+      <div class="icons">
+        <img src="Images/icon-3.png" alt="Gift box" />
+
+        <div class="info">
+          <h3>Offers & Gifts</h3>
+          <span>On selected orders</span>
+        </div>
+      </div>
+
+      <div class="icons">
+        <img src="Images/icon-4.png" alt="Secure payment" />
+
+        <div class="info">
+          <h3>Secure Payments</h3>
+          <span>Protected checkout</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Products Section ==================== -->
+
+    <section class="products" id="products">
+      <h1 class="heading">Latest <span>Products</span></h1>
+
+      <div class="box-container">
+        <!-- Product 1 -->
+        <div class="box">
+          <span class="discount">-10%</span>
+
+          <div class="image">
+            <img src="Images/img-1.jpg" alt="Pink flower arrangement" loading="lazy" />
+
+            <div class="icons">
+              <a href="#products" class="fas fa-heart" aria-label="Add flower 1 to wishlist"></a>
+              <a href="#contact" class="cart-btn">Add to Cart</a>
+              <a href="#products" class="fas fa-share" aria-label="Share flower 1"></a>
+            </div>
+          </div>
+
+          <div class="content">
+            <h3>Flower Pot</h3>
+            <div class="price">$12.99 <span>$15.99</span></div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="box">
+          <span class="discount">-15%</span>
+
+          <div class="image">
+            <img src="Images/img-2.jpg" alt="Beautiful flower bouquet" loading="lazy" />
+
+            <div class="icons">
+              <a href="#products" class="fas fa-heart" aria-label="Add flower 2 to wishlist"></a>
+              <a href="#contact" class="cart-btn">Add to Cart</a>
+              <a href="#products" class="fas fa-share" aria-label="Share flower 2"></a>
+            </div>
+          </div>
+
+          <div class="content">
+            <h3>Flower Pot</h3>
+            <div class="price">$12.99 <span>$15.99</span></div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="box">
+          <span class="discount">-5%</span>
+
+          <div class="image">
+            <img src="Images/img-3.jpg" alt="Fresh decorative flowers" loading="lazy" />
+
+            <div class="icons">
+              <a href="#products" class="fas fa-heart" aria-label="Add flower 3 to wishlist"></a>
+              <a href="#contact" class="cart-btn">Add to Cart</a>
+              <a href="#products" class="fas fa-share" aria-label="Share flower 3"></a>
+            </div>
+          </div>
+
+          <div class="content">
+            <h3>Flower Pot</h3>
+            <div class="price">$12.99 <span>$15.99</span></div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="box">
+          <span class="discount">-20%</span>
+
+          <div class="image">
+            <img src="Images/img-4.jpg" alt="Elegant floral arrangement" loading="lazy" />
+
+            <div class="icons">
+              <a href="#products" class="fas fa-heart" aria-label="Add flower 4 to wishlist"></a>
+              <a href="#contact" class="cart-btn">Add to Cart</a>
+              <a href="#products" class="fas fa-share" aria-label="Share flower 4"></a>
+            </div>
+          </div>
+
+          <div class="content">
+            <h3>Flower Pot</h3>
+            <div class="price">$12.99 <span>$15.99</span></div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="box">
+          <span class="discount">-17%</span>
+
+          <div class="image">
+            <img src="Images/img-5.jpg" alt="Colorful fresh flowers" loading="lazy" />
+
+            <div class="icons">
+              <a href="#products" class="fas fa-heart" aria-label="Add flower 5 to wishlist"></a>
+              <a href="#contact" class="cart-btn">Add to Cart</a>
+              <a href="#products" class="fas fa-share" aria-label="Share flower 5"></a>
+            </div>
+          </div>
+
+          <div class="content">
+            <h3>Flower Pot</h3>
+            <div class="price">$12.99 <span>$15.99</span></div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="box">
+          <span class="discount">-3%</span>
+
+          <div class="image">
+            <img src="Images/img-6.jpg" alt="Beautiful garden flowers" loading="lazy" />
+
+            <div class="icons">
+              <a href="#products" class="fas fa-heart" aria-label="Add flower 6 to wishlist"></a>
+              <a href="#contact" class="cart-btn">Add to Cart</a>
+              <a href="#products" class="fas fa-share" aria-label="Share flower 6"></a>
+            </div>
+          </div>
+
+          <div class="content">
+            <h3>Flower Pot</h3>
+            <div class="price">$12.99 <span>$15.99</span></div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="box">
+          <span class="discount">-18%</span>
+
+          <div class="image">
+            <img src="Images/img-7.jpg" alt="Decorative flower bouquet" loading="lazy" />
+
+            <div class="icons">
+              <a href="#products" class="fas fa-heart" aria-label="Add flower 7 to wishlist"></a>
+              <a href="#contact" class="cart-btn">Add to Cart</a>
+              <a href="#products" class="fas fa-share" aria-label="Share flower 7"></a>
+            </div>
+          </div>
+
+          <div class="content">
+            <h3>Flower Pot</h3>
+            <div class="price">$12.99 <span>$15.99</span></div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="box">
+          <span class="discount">-10%</span>
+
+          <div class="image">
+            <img src="Images/img-8.jpg" alt="Pink and white flowers" loading="lazy" />
+
+            <div class="icons">
+              <a href="#products" class="fas fa-heart" aria-label="Add flower 8 to wishlist"></a>
+              <a href="#contact" class="cart-btn">Add to Cart</a>
+              <a href="#products" class="fas fa-share" aria-label="Share flower 8"></a>
+            </div>
+          </div>
+
+          <div class="content">
+            <h3>Flower Pot</h3>
+            <div class="price">$12.99 <span>$15.99</span></div>
+          </div>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="box">
+          <span class="discount">-5%</span>
+
+          <div class="image">
+            <img src="Images/img-9.jpg" alt="Fresh seasonal flowers" loading="lazy" />
+
+            <div class="icons">
+              <a href="#products" class="fas fa-heart" aria-label="Add flower 9 to wishlist"></a>
+              <a href="#contact" class="cart-btn">Add to Cart</a>
+              <a href="#products" class="fas fa-share" aria-label="Share flower 9"></a>
+            </div>
+          </div>
+
+          <div class="content">
+            <h3>Flower Pot</h3>
+            <div class="price">$12.99 <span>$15.99</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Reviews Section ==================== -->
+
+    <section class="review" id="review">
+      <h1 class="heading">Customer's <span>Reviews</span></h1>
+
+      <div class="box-container">
+        <!-- Review 1 -->
+        <div class="box">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+          </div>
+
+          <p>
+            Absolutely beautiful flowers! The arrangement was fresh, elegant, and delivered with
+            care. I would definitely recommend this service.
+          </p>
+
+          <div class="user">
+            <img src="Images/pic-1.png" alt="Customer profile" loading="lazy" />
+
+            <div class="user-info">
+              <h3>John Doe</h3>
+              <span>Happy Customer</span>
+            </div>
+          </div>
+
+          <span class="fas fa-quote-right" aria-hidden="true"></span>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="box">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+          </div>
+
+          <p>
+            I loved the flowers! They were exactly what I expected, and the presentation was
+            wonderful. A great experience from start to finish.
+          </p>
+
+          <div class="user">
+            <img src="Images/pic-2.png" alt="Customer profile" loading="lazy" />
+
+            <div class="user-info">
+              <h3>Isabella</h3>
+              <span>Happy Customer</span>
+            </div>
+          </div>
+
+          <span class="fas fa-quote-right" aria-hidden="true"></span>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="box">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+          </div>
+
+          <p>
+            A wonderful collection of flowers with excellent presentation. The flowers made the
+            occasion even more special.
+          </p>
+
+          <div class="user">
+            <img src="Images/pic-3.png" alt="Customer profile" loading="lazy" />
+
+            <div class="user-info">
+              <h3>Morgan Smith</h3>
+              <span>Happy Customer</span>
+            </div>
+          </div>
+
+          <span class="fas fa-quote-right" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Contact Section ==================== -->
+
+    <section class="contact" id="contact">
+      <h1 class="heading"><span>Contact</span> Us</h1>
+
+      <div class="row">
+        <form action="#" method="post">
+          <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            class="box"
+            autocomplete="name"
+            aria-label="Your name"
+            required
+          />
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Your Email"
+            class="box"
+            autocomplete="email"
+            aria-label="Your email"
+            required
+          />
+
+          <input
+            type="tel"
+            name="phone"
+            placeholder="Phone Number"
+            class="box"
+            autocomplete="tel"
+            aria-label="Your phone number"
+          />
+
+          <textarea
+            name="message"
+            placeholder="Your Message"
+            class="box"
+            rows="6"
+            aria-label="Your message"
+            required
+          ></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <div class="image">
+          <img src="Images/contact-img.svg" alt="Contact us illustration" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Footer Section ==================== -->
+
+    <section class="footer">
+      <div class="box-container">
+        <!-- Quick Links -->
+        <div class="box">
+          <h3>Quick Links</h3>
+
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#products">Products</a>
+          <a href="#review">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <!-- Extra Links -->
+        <div class="box">
+          <h3>Extra Links</h3>
+
+          <a href="#contact">My Account</a>
+          <a href="#products">My Orders</a>
+          <a href="#products">Wishlist</a>
+          <a href="#review">Reviews</a>
+        </div>
+
+        <!-- Locations -->
+        <div class="box">
+          <h3>Locations</h3>
+
+          <a href="#contact">USA</a>
+          <a href="#contact">UK</a>
+          <a href="#contact">Canada</a>
+          <a href="#contact">Japan</a>
+          <a href="#contact">Bangladesh</a>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="box">
+          <h3>Contact Info</h3>
+
+          <a href="tel:+1234567890">+123-456-7890</a>
+
+          <a href="mailto:example@email.com"> example@email.com </a>
+
+          <a href="#contact">Dhaka, Bangladesh</a>
+
+          <img src="Images/payment.png" alt="Available payment methods" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="credit">
+        Created by <span>Maksudur Rahman</span> | &copy; <span id="year">2026</span> All rights
+        reserved.
+      </div>
+    </section>
+
+    <!-- ==================== JavaScript ==================== -->
+
+    <script>
+      // Automatically update copyright year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Close mobile navigation after selecting a link
+      const toggler = document.getElementById('toggler');
+      const navLinks = document.querySelectorAll('.navbar a');
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          toggler.checked = false;
+        });
+      });
+    </script>
+  </body>
+</html>

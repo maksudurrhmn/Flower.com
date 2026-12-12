@@ -1,0 +1,712 @@
+/* ========================================
+   Flower.com - Main Stylesheet
+   Author: Maksudur Rahman
+======================================== */
+
+/* CSS Variables */
+:root {
+  --pink: #e84393;
+  --dark: #333;
+  --gray: #666;
+  --light-gray: #999;
+  --white: #fff;
+  --light-bg: #fdf2f7;
+  --border: 0.1rem solid rgba(0, 0, 0, 0.1);
+  --shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 9rem;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: var(--dark);
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+
+section {
+  padding: 2rem 9%;
+}
+
+::selection {
+  background: var(--pink);
+  color: var(--white);
+}
+
+/* Reusable Components */
+.heading {
+  font-size: 4rem;
+  text-align: center;
+  padding: 1rem;
+  margin: 2rem 0;
+  color: var(--dark);
+  background: rgba(255, 51, 153, 0.05);
+}
+
+.heading span {
+  color: var(--pink);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.9rem 3.5rem;
+  border-radius: 5rem;
+  background: var(--dark);
+  color: var(--white);
+  font-size: 1.7rem;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--pink);
+  transform: translateY(-2px);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+label:focus-visible {
+  outline: 0.2rem solid var(--pink);
+  outline-offset: 0.3rem;
+}
+
+/* ========================================
+   Header
+======================================== */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 9%;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+header .logo {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+header .logo span {
+  color: var(--pink);
+}
+
+header .navbar a {
+  margin: 0 1.5rem;
+  font-size: 1.8rem;
+  color: var(--gray);
+  transition: color 0.2s ease;
+}
+
+header .navbar a:hover,
+header .navbar a:focus-visible {
+  color: var(--pink);
+}
+
+header .icons a {
+  margin-left: 1.5rem;
+  font-size: 2.5rem;
+  color: var(--dark);
+  transition: color 0.2s ease;
+}
+
+header .icons a:hover {
+  color: var(--pink);
+}
+
+header #toggler {
+  display: none;
+}
+
+header .fa-bars {
+  display: none;
+  padding: 0.5rem 1rem;
+  border: var(--border);
+  border-radius: 0.5rem;
+  font-size: 2.5rem;
+  color: var(--dark);
+  cursor: pointer;
+}
+
+/* ========================================
+   Home
+======================================== */
+
+.home {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  padding-top: 9rem;
+  background: url('Images/home-bg.jpg') no-repeat center;
+  background-size: cover;
+}
+
+.home .content {
+  max-width: 55rem;
+}
+
+.home .content h3 {
+  font-size: 6rem;
+  line-height: 1.2;
+  color: var(--dark);
+}
+
+.home .content span {
+  display: block;
+  padding: 1rem 0;
+  font-size: 3.5rem;
+  line-height: 1.4;
+  color: var(--pink);
+}
+
+.home .content p {
+  padding: 1rem 0;
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: var(--light-gray);
+}
+
+/* ========================================
+   About
+======================================== */
+
+.about .row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem 0 3rem;
+}
+
+.about .video-container {
+  position: relative;
+  flex: 1 1 40rem;
+}
+
+.about .video-container video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 1.5rem solid var(--white);
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+}
+
+.about .video-container h3 {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  padding: 1rem 2rem;
+  transform: translateY(-50%);
+  background: var(--white);
+  mix-blend-mode: screen;
+  text-align: center;
+  font-size: 3rem;
+}
+
+.about .row .content {
+  flex: 1 1 40rem;
+}
+
+.about .row .content h3 {
+  font-size: 3rem;
+  color: var(--dark);
+}
+
+.about .row .content p {
+  padding: 1rem 0;
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: var(--light-gray);
+}
+
+/* ========================================
+   Features / Service Icons
+======================================== */
+
+.icons-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background: #eee;
+}
+
+.icons-container .icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 25rem;
+  padding: 2rem;
+  background: var(--white);
+  border: var(--border);
+  border-radius: 0.5rem;
+}
+
+.icons-container .icons img {
+  width: auto;
+  height: 5rem;
+  margin-right: 2rem;
+  object-fit: contain;
+}
+
+.icons-container .info h3 {
+  padding-bottom: 0.5rem;
+  font-size: 1.5rem;
+  color: var(--dark);
+}
+
+.icons-container .info span {
+  font-size: 1.3rem;
+  color: var(--gray);
+}
+
+/* ========================================
+   Products
+======================================== */
+
+.products .box-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.products .box-container .box {
+  position: relative;
+  flex: 1 1 30rem;
+  overflow: hidden;
+  border: var(--border);
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+  background: var(--white);
+}
+
+.products .box .discount {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 1;
+  padding: 0.7rem 1rem;
+  border-radius: 0.5rem;
+  background: rgba(255, 51, 153, 0.05);
+  color: var(--pink);
+  font-size: 2rem;
+}
+
+.products .box .image {
+  position: relative;
+  overflow: hidden;
+  padding-top: 2rem;
+  text-align: center;
+}
+
+.products .box .image img {
+  width: 100%;
+  height: 25rem;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.products .box:hover .image img {
+  transform: scale(1.08);
+}
+
+.products .box .image .icons {
+  position: absolute;
+  right: 0;
+  bottom: -7rem;
+  left: 0;
+  display: flex;
+  transition: bottom 0.3s ease;
+}
+
+.products .box:hover .image .icons,
+.products .box:focus-within .image .icons {
+  bottom: 0;
+}
+
+.products .box .image .icons a {
+  width: 50%;
+  height: 5rem;
+  line-height: 5rem;
+  background: var(--pink);
+  color: var(--white);
+  font-size: 2rem;
+  text-align: center;
+}
+
+.products .box .image .icons a:hover {
+  background: var(--dark);
+}
+
+.products .box .image .icons .cart-btn {
+  width: 100%;
+  border-right: 0.1rem solid rgba(255, 255, 255, 0.4);
+  border-left: 0.1rem solid rgba(255, 255, 255, 0.4);
+}
+
+.products .box .content h3 {
+  padding: 1.5rem 0;
+  color: var(--dark);
+  font-size: 2.5rem;
+  text-align: center;
+}
+
+.products .box .price {
+  padding-bottom: 1.5rem;
+  color: var(--pink);
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.products .box .price span {
+  color: var(--light-gray);
+  font-size: 1.5rem;
+  font-weight: 400;
+  text-decoration: line-through;
+}
+
+/* ========================================
+   Reviews
+======================================== */
+
+.review .box-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.review .box-container .box {
+  position: relative;
+  display: flex;
+  flex: 1 1 30rem;
+  flex-direction: column;
+  padding: 3rem 2rem;
+  border: var(--border);
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+}
+
+.review .box .stars i {
+  color: var(--pink);
+  font-size: 2rem;
+}
+
+.review .box p {
+  flex: 1;
+  padding-top: 2rem;
+  color: var(--light-gray);
+  font-size: 1.5rem;
+  line-height: 1.8;
+}
+
+.review .box .user {
+  display: flex;
+  align-items: center;
+  padding-top: 2rem;
+}
+
+.review .box .user img {
+  width: 6rem;
+  height: 6rem;
+  margin-right: 1rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.review .box .user h3 {
+  color: var(--dark);
+  font-size: 2rem;
+}
+
+.review .box .user span {
+  color: var(--light-gray);
+  font-size: 1.5rem;
+}
+
+.review .box .fa-quote-right {
+  position: absolute;
+  right: 3rem;
+  bottom: 3rem;
+  color: #eee;
+  font-size: 6rem;
+}
+
+/* ========================================
+   Contact
+======================================== */
+
+.contact .row {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.contact .row form {
+  flex: 1 1 40rem;
+  padding: 2rem 2.5rem;
+  border: var(--border);
+  border-radius: 0.5rem;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.contact .row .image {
+  flex: 1 1 40rem;
+}
+
+.contact .row .image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.contact .row form .box {
+  width: 100%;
+  margin: 0.7rem 0;
+  padding: 1rem;
+  border: var(--border);
+  border-radius: 0.5rem;
+  color: var(--dark);
+  font-size: 1.7rem;
+  text-transform: none;
+  transition: border-color 0.2s ease;
+}
+
+.contact .row form .box:focus {
+  border-color: var(--pink);
+}
+
+.contact .row form textarea {
+  min-height: 15rem;
+  resize: vertical;
+}
+
+/* ========================================
+   Footer
+======================================== */
+
+.footer {
+  border-top-left-radius: 8rem;
+  border-top-right-radius: 8rem;
+  background: var(--light-bg);
+}
+
+.footer .box-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footer .box-container .box {
+  flex: 1 1 25rem;
+}
+
+.footer .box-container .box h3 {
+  padding: 1rem 0;
+  color: var(--dark);
+  font-size: 2.5rem;
+  text-decoration: underline;
+  text-underline-offset: 0.5rem;
+}
+
+.footer .box-container .box a {
+  display: block;
+  padding: 0.5rem 0;
+  color: var(--gray);
+  font-size: 1.5rem;
+  transition: color 0.2s ease;
+}
+
+.footer .box-container .box a:hover {
+  color: var(--pink);
+  text-decoration: underline;
+}
+
+.footer .box-container .box img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 1rem;
+}
+
+.footer .credit {
+  margin-top: 1.5rem;
+  padding: 2.5rem 1.5rem 1.5rem;
+  border-top: var(--border);
+  color: var(--dark);
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+.footer .credit span {
+  color: var(--pink);
+}
+
+/* ========================================
+   Responsive Design
+======================================== */
+
+@media (max-width: 991px) {
+  html {
+    font-size: 55%;
+  }
+
+  header {
+    padding: 2rem;
+  }
+
+  section {
+    padding: 2rem;
+  }
+
+  .home {
+    background-position: left;
+  }
+}
+
+@media (max-width: 768px) {
+  header .fa-bars {
+    display: block;
+  }
+
+  header .navbar {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    padding: 1rem 2rem;
+    background: #eee;
+    border-top: var(--border);
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    transition: clip-path 0.3s ease;
+  }
+
+  header #toggler:checked ~ .navbar {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  header .navbar a {
+    display: block;
+    margin: 1.5rem 0;
+    padding: 1.5rem;
+    border: var(--border);
+    border-radius: 0.5rem;
+    background: var(--white);
+  }
+
+  header .icons a {
+    margin-left: 1rem;
+    font-size: 2.2rem;
+  }
+
+  .home {
+    min-height: 80vh;
+  }
+
+  .home .content h3 {
+    font-size: 5rem;
+  }
+
+  .home .content span {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 450px) {
+  html {
+    font-size: 50%;
+  }
+
+  header {
+    padding: 1.5rem;
+  }
+
+  header .logo {
+    font-size: 2.5rem;
+  }
+
+  header .icons a {
+    margin-left: 0.8rem;
+    font-size: 2rem;
+  }
+
+  .heading {
+    font-size: 3rem;
+  }
+
+  .home {
+    min-height: 70vh;
+    background-position: 60% center;
+  }
+
+  .home .content {
+    max-width: 100%;
+  }
+
+  .home .content h3 {
+    font-size: 4.5rem;
+  }
+
+  .contact .row form {
+    padding: 1.5rem;
+  }
+}
+
+/* ========================================
+   Accessibility: Reduced Motion
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
